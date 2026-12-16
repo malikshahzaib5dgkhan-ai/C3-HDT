@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Environments and local configuration
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+*credentials*.json
+*token*.json
+*secret*.json
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*~
+
+# Restricted/raw clinical data; approved aggregate result tables remain trackable.
+/data/raw/
+/data/private/
+/data/restricted/
+/z_alizadeh_sani.csv
+/cleveland.csv
+/statlog.csv
+*.nii
+*.nii.gz
+*.dcm
+*.dicom
+*.nrrd
+*.mha
+*.mhd
+
+# Patient-level predictions and private run artifacts
+/predictions/private/
+/predictions/restricted/
+/predictions/oof/
+/checkpoints/private/
+/checkpoints/restricted/
+
+# Large model binaries and temporary experimental outputs
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
+*.model
+/results/tmp/
+/results/temporary/
+/results/surrogate_tmp/
+/results/invalid_tmp/
+
+# Unrelated archive currently awaiting owner-approved disposition
+/IMEI-TRACKER-main.zip

@@ -1,0 +1,14 @@
+# Direct dependencies imported by the tabular notebook and the separate imaging study.
+# No verified package lock or installed-version manifest is available locally.
+imbalanced-learn
+google-colab
+matplotlib
+nibabel
+numpy
+pandas
+scikit-learn
+seaborn
+shap
+torch
+ucimlrepo
+xgboost
