@@ -1,0 +1,22 @@
+{
+  "status": "template - not an experiment record",
+  "study": "",
+  "notebook_path": "",
+  "notebook_revision": "",
+  "dataset_name": "",
+  "dataset_source": "",
+  "dataset_version": "",
+  "dataset_sha256": "",
+  "data_access_approval": "",
+  "cohort_definition": "",
+  "split_strategy": "",
+  "random_seed": null,
+  "preprocessing": [],
+  "model": "",
+  "feature_selection": "",
+  "metrics": [],
+  "uncertainty_method": "",
+  "package_versions": {},
+  "aggregate_results_path": "",
+  "patient_level_outputs_stored_privately": true
+}
